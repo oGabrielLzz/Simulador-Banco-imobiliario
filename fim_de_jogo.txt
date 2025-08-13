@@ -1,0 +1,4 @@
+Jogador;Saldo;Propriedades
+*Carol;670;Av. 9 de Julho,Interlagos,Morumbi
+Alice;298;Av. Brigadeiro Faria Lima,Estacao Rodoviaria,Copacabana
+Bob;572;Av. Nossa Sra. de Copacabana,Av. Reboucas,Rua Augusta,Companhia  de Navegacao
